@@ -48,9 +48,9 @@ This project focuses on developing an interactive Sales Dashboard using Microsof
 Excel Data Analysis | Data Cleaning | Data Visualization | Pivot Tables | Dashboard Development | Business Intelligence
 
 ## 📁 Project Files
-- `Sales_Dashboard.xlsx` – Interactive Excel dashboard.
+<a href="https://github.com/rishabhshrivastav7272/DATA-ANALYTICS-PORTFOLIO/blob/main/DATA.xlsx">- `Sales_Dashboard.xlsx` – Interactive Excel dashboard.</a>
 - `Dataset.xlsx` – Raw sales dataset.
-- `Dashboard.png` – Dashboard preview.
+<a href="https://github.com/rishabhshrivastav7272/DATA-ANALYTICS-PORTFOLIO/blob/main/SALES_DASH.PNG">- `Dashboard.png` – Dashboard preview.</a>
 
 ## 🚀 Conclusion
 This project demonstrates practical Excel skills for real-world sales data analysis. It transforms raw sales data into meaningful visual insights and helps businesses monitor performance, identify opportunities, and make informed decisions.
