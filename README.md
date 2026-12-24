@@ -1,6 +1,9 @@
 # DATA-ANALYTICS-PORTFOLIO
 # 📊 Sales Dashboard – Excel Project
 
+<img width="544" height="353" alt="SALES_DASH" src="https://github.com/user-attachments/assets/244e7fb0-0c5c-4e9a-ab08-7fc2a0135909" />
+
+
 ## 📌 Project Overview
 This project focuses on developing an interactive Sales Dashboard using Microsoft Excel to analyze sales performance and gain meaningful business insights. The dashboard provides a comprehensive overview of sales, profit, quantity sold, and business performance across different categories, products, regions, and time periods.
 
